@@ -1,6 +1,6 @@
-# Todo List Full-Stack (React + Express + SQLite / Supabase)
+# Todo List Full-Stack
 
-Aplikasi **To-Do List** full-stack yang terdiri dari frontend **React + Vite** dan backend **REST API Express** yang terhubung ke database sungguhan (**SQLite** secara default, atau **Supabase / PostgreSQL** jika `DATABASE_URL` diisi di `.env`).
+Aplikasi **To-Do List** full-stack yang terdiri dari frontend **React + Vite** dan backend **REST API Express** yang terhubung ke database online
 
 ## Struktur Folder
 
@@ -41,7 +41,8 @@ todo-list-fullstack/
 
 ## Prasyarat
 
-- **Node.js v22.5+ / v24+** (menggunakan `node:sqlite` bawaan untuk mode SQLite lokal, atau `pg` jika terhubung ke Supabase/PostgreSQL).
+- **Node.js v22.5+ / v24+** 
+menggunakan `node:sqlite` bawaan untuk mode SQLite lokal, atau `pg` jika terhubung ke Supabase/PostgreSQL
 
 ## Setup Database & Menjalankan Backend
 
@@ -143,3 +144,6 @@ Buka terminal baru, lalu:
 ![Konfirmasi Hapus](./screenshots/konfirmasi-hapus.png)
 ![Database Todos Offline](./screenshots/database-todos-local.png)
 ![Database Todos Online ](./screenshots/database-todos-international.png)
+
+ ## link video
+ <a href="https://drive.google.com/file/d/1oMEBALiXImOeJwqkHZxZKttE0L-pztqE/view?usp=sharing"> Tampilkan Dosa </a>

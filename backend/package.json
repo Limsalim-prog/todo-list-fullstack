@@ -1,0 +1,30 @@
+{
+  "name": "todo-list-backend",
+  "version": "1.0.0",
+  "description": "REST API backend untuk aplikasi To-Do List dengan Express, SQLite, dan dukungan PostgreSQL/Supabase",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "db:init": "node scripts/initDb.js",
+    "db:show": "node scripts/inspectDb.js"
+  },
+  "keywords": [
+    "todo",
+    "rest-api",
+    "express",
+    "sqlite",
+    "postgresql",
+    "supabase"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

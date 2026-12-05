@@ -8,27 +8,27 @@ Aplikasi **To-Do List** full-stack yang terdiri dari frontend **React + Vite** d
 todo-list-fullstack/
 ├── backend/
 │   ├── config/
-│   │   └── db.js               # Adapter database (SQLite default + PostgreSQL/Supabase)
+│   │   └── db.js               
 │   ├── controllers/
-│   │   └── todoController.js   # Logika CRUD + validasi request
-│   ├── database/               # Folder tempat file todos.db dibuat otomatis (mode SQLite)
+│   │   └── todoController.js   
+│   ├── database/               
 │   ├── routes/
-│   │   └── todoRoutes.js       # Routing endpoint /api/todos
+│   │   └── todoRoutes.js       
 │   ├── scripts/
-│   │   ├── initDb.js           # Skrip inisialisasi tabel & seed data (npm run db:init)
-│   │   └── inspectDb.js        # Skrip CLI untuk melihat isi tabel todos (npm run db:show)
+│   │   ├── initDb.js           
+│   │   └── inspectDb.js        
 │   ├── sql/
-│   │   ├── schema.sql          # Skema SQL & seed data untuk SQLite
-│   │   └── schema.supabase.sql # Skema SQL & seed data untuk PostgreSQL / Supabase
+│   │   ├── schema.sql          
+│   │   └── schema.supabase.sql 
 │   ├── .env.example
 │   ├── app.js
 │   ├── index.js
 │   └── package.json
 ├── frontend/
 │   ├── src/
-│   │   ├── components/         # Modal tambah/edit, modal konfirmasi hapus, toast
-│   │   ├── pages/              # Halaman utama (/) & detail (/todo/:id)
-│   │   ├── services/           # Klien REST API (fetch)
+│   │   ├── components/         
+│   │   ├── pages/              
+│   │   ├── services/           
 │   │   ├── App.jsx
 │   │   ├── index.css
 │   │   └── main.jsx
@@ -75,7 +75,7 @@ todo-list-fullstack/
    npm start
    ```
    - Server berjalan di `http://localhost:5000`.
-   - Untuk melihat isi tabel `todos` langsung dari terminal (berguna saat demo video):
+   - Untuk melihat isi tabel `todos` langsung dari terminal:
      ```bash
      npm run db:show
      ```
@@ -139,6 +139,7 @@ Buka terminal baru, lalu:
 ### 4. Modal Update Todo
 ![Modal Update Todo](./screenshots/modal-update-todo.png)
 
-### 5. Konfirmasi Hapus & Bukti Database
+### 5. Konfirmasi Hapus, Bukti Database lokal dan online
 ![Konfirmasi Hapus](./screenshots/konfirmasi-hapus.png)
-![Database Todos](./screenshots/database-todos.png)
+![Database Todos Offline](./screenshots/database-todos-local.png)
+![Database Todos Online ](./screenshots/database-todos-international.png)

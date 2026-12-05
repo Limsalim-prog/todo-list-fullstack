@@ -140,9 +140,11 @@ Buka terminal baru, lalu:
 ### 4. Modal Update Todo
 ![Modal Update Todo](./screenshots/modal-update-todo.png)
 
-### 5. Konfirmasi Hapus, Bukti Database lokal dan online
+### 5. Konfirmasi Hapus
 ![Konfirmasi Hapus](./screenshots/konfirmasi-hapus.png)
+### 6. Bukti Database Local menggunakan postman
 ![Database Todos Offline](./screenshots/database-todos-local.png)
+### 7. Bukti Database Online menggunakan supabase
 ![Database Todos Online ](./screenshots/database-todos-international.png)
 
  ## link video
